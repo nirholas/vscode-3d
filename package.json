@@ -401,7 +401,7 @@
 		"three": "^0.187.0"
 	},
 	"devDependencies": {
-		"@types/vscode": "^1.146.0",
+		"@types/vscode": "^1.150.0",
 		"esbuild": "^0.28.1"
 	},
 	"overrides": {
